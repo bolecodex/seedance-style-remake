@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+*.pyc
+*.egg-info/
+dist/
+build/
+job*/
+video/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.html
